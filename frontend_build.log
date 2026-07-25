@@ -1,0 +1,10 @@
+npm ERR! code ENOENT
+npm ERR! syscall open
+npm ERR! path /home/szemainwong/NTU-SCTP/Resume-for-JD-Evaluator-Optimizer/frontend/package.json
+npm ERR! errno -2
+npm ERR! enoent ENOENT: no such file or directory, open '/home/szemainwong/NTU-SCTP/Resume-for-JD-Evaluator-Optimizer/frontend/package.json'
+npm ERR! enoent This is related to npm not being able to find a file.
+npm ERR! enoent 
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     /home/szemainwong/.npm/_logs/2026-07-25T10_08_57_680Z-debug-0.log
