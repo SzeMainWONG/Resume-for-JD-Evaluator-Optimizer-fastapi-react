@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(python3 -m venv .venv)",
+      "Bash(./.venv/bin/pip install *)",
+      "Bash(python3 *)",
+      "Bash(./.venv/bin/streamlit *)",
+      "Bash(streamlit run *)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(chmod +x *)",
+      "Bash(zip *)",
+      "Bash(./load_servers.sh *)",
+      "WebSearch"
+    ]
+  }
+}
